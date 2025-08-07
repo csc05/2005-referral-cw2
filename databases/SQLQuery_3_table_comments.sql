@@ -1,0 +1,10 @@
+CREATE TABLE CW2.Comments (
+    CommentID INT PRIMARY KEY,
+    TrailID INT NOT NULL,
+    UserID INT NOT NULL,
+    CommentText VARCHAR(1000) NOT NULL,
+    CreatedAt DATETIME NOT NULL DEFAULT GETDATE(),
+    UpdatedAt DATETIME,
+    FOREIGN KEY (TrailID) REFERENCES CW2.Trails(TrailID),
+    FOREIGN KEY (UserID) REFERENCES CW2.Users(UserID)
+);

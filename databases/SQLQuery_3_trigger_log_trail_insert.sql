@@ -1,0 +1,8 @@
+CREATE TRIGGER CW2.LogTrailInsert
+ON CW2.Trails
+AFTER INSERT
+AS
+BEGIN
+    INSERT INTO CW2.TrailLog (TrailID, AddedBy)
+    SELECT TrailID, CreatorUserID FROM INSERTED;
+END;

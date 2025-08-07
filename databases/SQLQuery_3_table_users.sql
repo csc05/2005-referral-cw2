@@ -1,0 +1,4 @@
+CREATE TABLE CW2.Users (
+    UserID INT PRIMARY KEY,
+    UserName VARCHAR(100) NOT NULL
+);

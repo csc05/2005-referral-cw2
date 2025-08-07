@@ -1,0 +1,7 @@
+CREATE TABLE CW2.TrailLog (
+    LogID INT PRIMARY KEY IDENTITY(1,1),
+    TrailID INT,
+    AddedBy INT,
+    Timestamp DATETIME DEFAULT GETDATE()
+);
+
